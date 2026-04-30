@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas - Hotel Paraíso</title>
+    <script src="https://unpkg.com/imask"></script>
+    <link rel="stylesheet" href="style.css">
+    </head>
+
+<body>
+    <a href="Index.html" class="btn-home" title="Voltar para a Página Inicial">
+        <img src="image/001-home.png" alt="Home" class="icon-home">
+    </a>
+    
+    <header class="hero">
+        <nav class="navbar1">
+            <div class="logo">
+                <img src="image/logo-hotel-paraiso.png" alt="Logo Hotel Paraíso">
+            </div>
+        </nav>
+    </header>
+
+    <section class="reservas-section">
+        <div class="reservas-container">
+            <h2>Solicite sua Reserva</h2>
+            <p>Preencha os dados abaixo e entraremos em contato para confirmar sua estadia.</p>
+
+            <form action="#" method="post" class="reserva-form">
+                <div class="form-grid">
+                    <div class="field full-width">
+                        <label>Nome Completo</label>
+                        <input type="text" name="reserva-nome" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Telefone</label>
+                        <input type="tel" name="reserva-tel" placeholder="(00) 00000-0000" required>
+                    </div>
+
+                    <div class="field">
+                        <label>E-mail</label>
+                        <input type="email" name="reserva-email" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Tipo de Quarto</label>
+                        <select name="tipo-quarto" required>
+                            <option value="">Selecione...</option>
+                            <option value="standard">Standard</option>
+                            <option value="luxo">Suíte Luxo Mar</option>
+                            <option value="familia">Suíte Família</option>
+                            <option value="presidencial">Presidencial</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Quantidade de Hóspedes</label>
+                        <input type="number" name="qtd-hospedes" min="1" max="10" value="1">
+                    </div>
+
+                    <div class="field">
+                        <label>Data de Entrada</label>
+                        <input type="date" name="check-in" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Data de Saída</label>
+                        <input type="date" name="check-out" required>
+                    </div>
+
+                    <div class="field">
+                        <label>Forma de Pagamento</label>
+                        <select name="pagamento" required>
+                            <option value="pix">Pix (5% desconto)</option>
+                            <option value="cartao">Cartão de Crédito</option>
+                            <option value="boleto">Boleto Bancário</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Necessidade Especial?</label>
+                        <select name="pcd">
+                            <option value="nao">Não</option>
+                            <option value="sim">Sim (Acessibilidade)</option>
+                        </select>
+                    </div>
+
+                    <div class="field full-width">
+                        <label>Observações</label>
+                        <textarea name="obs-reserva" rows="3"
+                            placeholder="Ex: Cama extra, restrições alimentares..."></textarea>
+                    </div>
+                </div>
+
+                <div class="botoes-form">
+                    <button type="submit" class="btn-enviar">Confirmar Reservas</button>
+                    <button type="reset" class="btn-limpar">Limpar Campos</button>
+                </div>
+            </form>
+
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Máscara ao telefone
+            const telefoneInput = document.querySelector('input[name="reserva-tel"]');
+            if (telefoneInput && window.IMask) {
+                IMask(telefoneInput, {
+                    mask: '(00) 00000-0000'
+                });
+            }
+
+            // Validação de Datas (Check-in e Check-out)
+            const checkinInput = document.querySelector('input[name="check-in"]');
+            const checkoutInput = document.querySelector('input[name="check-out"]');
+
+            if (checkinInput && checkoutInput) {
+                const hoje = new Date().toISOString().split('T')[0];
+                checkinInput.min = hoje;
+
+                checkinInput.addEventListener('change', function() {
+                    checkoutInput.min = this.value;
+                    if (checkoutInput.value && checkoutInput.value < this.value) {
+                        checkoutInput.value = '';
+                    }
+                });
+            }
+
+            // Agora que os botões estão no lugar certo, o envio fica mais simples!
+            const form = document.querySelector('.reserva-form');
+            if (form) {
+                form.addEventListener('submit', function(event) {
+                    event.preventDefault(); // Evita recarregar a página
+                    alert('Solicitação de reserva enviada com sucesso! Em breve entraremos em contato.');
+                    form.reset();
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

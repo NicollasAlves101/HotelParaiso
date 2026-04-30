@@ -1,0 +1,458 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    background-color: #f7dd7d;
+}
+
+body {
+    background-color: #f7dd7d;
+}
+
+.logo img {
+    height: 150px;
+    display: block;
+}
+
+.hero {
+    background-color: #406aaf;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px; 
+    color: white;
+}
+
+
+.navbar {
+    background-color: #4a7ab5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    height: 100px;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero-content {
+    color: aliceblue;
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center;   
+    text-align: center;     
+    min-height: 10vh;  
+    background-color: #406aaf;
+}
+
+
+
+.hero-content h1 {
+   
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    text-align: center;
+};
+
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+
+.btn-reserva {
+    background-color: #f2d974;
+    color: #333;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-bottom: 10px;
+}
+
+
+.btn-reserva:hover {
+    background-color: #e6c543;
+}
+
+
+
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+}
+.card img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover; 
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card p {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #444;
+}
+
+* {
+    background: #406aaf;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+:root {
+    --primary-color: #1a2a3a; 
+    --accent-color: #d4af37; 
+    --text-dark: #ffffff;
+    --text-light: #fff;
+    --bg-light: #f4f7f6;
+    --transition: all 0.3s ease;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.hero-section {
+    
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; 
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    color: var(--text-light);
+    padding: 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: fadeInUp 1s ease-out;
+
+}
+
+.hero-content h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+    letter-spacing: 3px;
+}
+
+.slogan {
+    font-size: 1.4rem;
+    font-style: italic;
+    margin-bottom: 2rem;
+    color: var(--accent-color);
+}
+
+.apresentacao {
+    font-size: 1.1rem;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 2rem;
+}
+
+
+.btn-reserva, .btn-enviar {
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background-color: var(--accent-color);
+    color: var(--text-light);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    
+}
+
+.btn-reserva:hover, .btn-enviar:hover {
+    transform: translateY(-3px);
+    background-color: #b8962e;
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+}
+
+
+.booking-form {
+    max-width: 900px;
+    margin: -50px auto 100px; 
+    background:#ffe8be;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 10;
+}
+
+.booking-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--primary-color);
+    font-size: 2rem;
+    background:#ffe8be;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--primary-color);
+}
+
+.field input, .field textarea {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: var(--transition);
+    outline: none;
+}
+
+.field input:focus, .field textarea:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.btn-enviar {
+    margin-top: 30px;
+    width: 100%;
+    background-color: var(--primary-color); 
+}
+
+.btn-enviar:hover {
+    background-color: #243b55;
+}
+
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .full-width {
+        grid-column: span 1;
+    }
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+}
+
+.navbar {
+    background-color: var(--blue-dark); 
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    color: var(--yellow-accent);
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--yellow-accent);
+}
+
+
+.reservas-section {
+    padding: 80px 20px;
+    background-color: #ffe8be;
+}
+
+.reservas-container {
+    max-width: 800px;
+    margin: 0 auto;
+    border: 1px solid var(--beige-bg);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(66, 122, 181, 0.1);
+}
+
+.reservas-container h2 {
+    color: var(--blue-primary);
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.reservas-container p {
+    text-align: center;
+    color: #fdf7f7;
+    margin-bottom: 30px;
+}
+
+.reserva-form select {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    background-color: var(--beige-bg);
+    cursor: pointer;
+}
+
+.btn-confirmar-reserva {
+    display: block;
+    width: 100%;
+    margin-top: 30px;
+    padding: 18px;
+    background-color: var(--blue-primary);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-confirmar-reserva:hover {
+    background-color: var(--blue-dark);
+    box-shadow: 0 5px 15px rgba(64, 106, 175, 0.3);
+}
+.btn-home {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.icon-home {
+    width: 40px;
+    height: auto;
+    cursor: pointer;
+}
+
+.btn-home:hover {
+    transform: scale(1.15);
+}
+
+.btn-sair {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border: none;    
+    padding: 0;
+    cursor: pointer;
+    outline: none;
+    list-style: none; 
+    text-decoration: none;
+    transition:transform 0.3s ease
+}
+.btn-sair:hover {
+    transform: scale(1.15);
+    
+}
+.btn-limpar {
+    flex: 1; 
+    padding: 15px;
+    background-color: var(--beige-bg); 
+    color: var(--blue-dark); 
+    border: 1px solid var(--blue-primary);
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-limpar:hover {
+    background-color: #f7dd7d; 
+    color: var(--blue-dark);
+}
+
+@media (max-width: 600px) {
+    .form-actions {
+        flex-direction: column;
+    }
+}

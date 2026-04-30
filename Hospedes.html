@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hospedes</title>
+    <script src="https://unpkg.com/imask"></script>
+    <link rel="stylesheet" href="style.css">
+     <script src="scripts.js" defer></script>
+</head>
+
+<body>
+    <a href="Index.html" class="btn-home" title="Voltar para a Página Inicial">
+        <img src="image/001-home.png" alt="Home" class="icon-home">
+    </a>
+    <header class="hero">
+    <nav class="navbar1">
+        <div class="logo">
+            <img src="image/logo-hotel-paraiso.png" alt="Logo Hotel Paraíso">
+        </div>
+    </nav> </header>
+    <section class="booking-form">
+        <h2>Ficha de Cadastro de Hóspede</h2>
+        <form action="#" method="post">
+            <div class="form-grid">
+                <div class="field full-width">
+                    <label>Nome Completo</label>
+                    <input type="text" name="nome" placeholder="Digite seu nome completo" required>
+                </div>
+
+                <div class="field">
+                    <label>CPF</label>
+                    <input type="text" name="cpf" placeholder="000.000.000-00" required>
+                </div>
+
+                <div class="field">
+                    <label>RG</label>
+                    <input type="text" name="rg" placeholder="00.000.000-0" required>
+                </div>
+
+                <div class="field">
+                    <label>Telefone</label>
+                    <input type="tel" name="telefone" placeholder="(00) 00000-0000" required>
+                </div>
+
+                <div class="field">
+                    <label>E-mail</label>
+                    <input type="email" name="email" placeholder="seu@email.com" required>
+                </div>
+
+                <div class="field">
+                    <label>Data de Nascimento</label>
+                    <input type="date" name="nascimento" required>
+                </div>
+
+                <div class="field">
+                    <label>Nº de Acompanhantes</label>
+                    <input type="number" name="acompanhantes" min="0" value="0">
+                </div>
+
+                <div class="field full-width">
+                    <label>Endereço</label>
+                    <input type="text" name="endereco" placeholder="Rua, número, bairro..." required>
+                </div>
+
+                <div class="field">
+                    <label>Cidade</label>
+                    <input type="text" name="cidade" required>
+                </div>
+
+                <div class="field">
+                    <label>Estado</label>
+                    <input type="text" name="estado" required>
+                </div>
+
+                <div class="field">
+                    <label>País</label>
+                    <input type="text" name="pais" required>
+                </div>
+
+                <div class="field full-width">
+                    <label>Observações Especiais</label>
+                    <textarea name="observacoes" rows="4"
+                        placeholder="Ex: Alergias, preferência de andar, cama extra..."></textarea>
+                    <div>
+                        <button type="reset" class="btn-limpar">Limpar Campos</button>
+                        <button type="submit" class="btn-enviar">Confirmar Cadastro</button>
+                    </div>
+                </div>
+        </form>
+    </section>
+    <script>
+
+    </script>
+</body>
